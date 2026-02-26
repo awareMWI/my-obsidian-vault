@@ -1,0 +1,34 @@
+{
+  "hiw26": {
+    "_type": "howItWorks2026",
+    "backgroundImage": {
+      "_type": "image",
+      "asset": {
+        "_ref": "image-e7dacdcc062ad71a78b0fddbb7594630c3982b99-5760x3320-png",
+        "_type": "reference"
+      }
+    },
+    "backgroundImageMobile": {
+      "_type": "image",
+      "asset": {
+        "_ref": "image-2dc9a49d27000395952f29f25978b3339c200036-880x774-png",
+        "_type": "reference"
+      }
+    },
+    "buttonLink": "/register#move",
+    "buttonText": "Register Today",
+    "coverImage": {
+      "_type": "image",
+      "asset": {
+        "_ref": "image-0204d993d45d675a48d627163baa5af286ef2ce6-1920x1080-png",
+        "_type": "reference"
+      }
+    },
+    "iconText": [
+      "Choose Your Camp",
+      "Promote Your Camp",
+      "Connect with Your Students"
+    ],
+    "video": " https://vimeo.com/865680381"
+  }
+}

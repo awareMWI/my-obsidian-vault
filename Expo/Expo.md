@@ -1,0 +1,3 @@
+- Expo-CLI error - The error is was getting on the expo-clie was that Expo-CLI was no longer working with Node 17+. I found out that Expo is moving to a new version of the CLI with just Expo. [[https://blog.expo.dev/the-new-expo-cli-f4250d8e3421 | This article]] explains that. After some more research, the CLI version I was using was installed on Node 16, and I would have to go back to that version to uninstall the Expo-CLI and install Expo. I moved back to the latest Node version and it's working now.
+
+[[File Structure]] 

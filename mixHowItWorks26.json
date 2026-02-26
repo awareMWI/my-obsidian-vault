@@ -1,0 +1,27 @@
+{
+  "hiw26": {
+    "_type": "howItWorks2026",
+    "backgroundImage": {
+      "_type": "image",
+      "asset": {
+        "_ref": "image-04343aeb81f5bc3add3ac268283b9d99db7fa179-5760x3696-png",
+        "_type": "reference"
+      }
+    },
+    "buttonLink": "/register#mix",
+    "buttonText": "Register Today",
+    "coverImage": {
+      "_type": "image",
+      "asset": {
+        "_ref": "image-7837014554875f496f88c97e6e1835a03359b2dc-1920x1080-png",
+        "_type": "reference"
+      }
+    },
+    "iconText": [
+      "Pick Your  Camp",
+      "Promote Your Camp",
+      "Enjoy Going to Camp Again"
+    ],
+    "video": " https://vimeo.com/865679305"
+  }
+}

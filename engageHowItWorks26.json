@@ -1,0 +1,27 @@
+{
+  "hiw26": {
+    "_type": "howItWorks2026",
+    "backgroundImage": {
+      "_type": "image",
+      "asset": {
+        "_ref": "image-8ab82775faa04abb4f91f576b4c67dd930228077-5760x3822-png",
+        "_type": "reference"
+      }
+    },
+    "buttonLink": "https://share.hsforms.com/1DBTmwXFQRdqJlY5-PoecLg1cmrf",
+    "buttonText": "Register Today",
+    "coverImage": {
+      "_type": "image",
+      "asset": {
+        "_ref": "image-ba16ebe7dae06752462a92d03e05d87f90330221-1920x1080-png",
+        "_type": "reference"
+      }
+    },
+    "iconText": [
+      "Request info from us",
+      "Pick and promote your trip",
+      "Walk with your students through a transformational experience"
+    ],
+    "video": "https://vimeo.com/1012575740"
+  }
+}

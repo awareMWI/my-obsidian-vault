@@ -1,0 +1,27 @@
+{
+  "hiw26": {
+    "_type": "howItWorks2026",
+    "backgroundImage": {
+      "_type": "image",
+      "asset": {
+        "_ref": "image-2a1f5ece7b556d60944071736dd92e8c1f05200d-5760x3808-png",
+        "_type": "reference"
+      }
+    },
+    "buttonLink": "/register#superstart",
+    "buttonText": "Register Today",
+    "coverImage": {
+      "_type": "image",
+      "asset": {
+        "_ref": "image-69352c6589744124d4045e7b165056c9f30e87d0-1920x1080-png",
+        "_type": "reference"
+      }
+    },
+    "iconText": [
+      "Register for an Event",
+      "Promote Your Camp",
+      "Help your preteens prepare for middle school life."
+    ],
+    "video": "https://vimeo.com/865692582"
+  }
+}

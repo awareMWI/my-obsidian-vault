@@ -1,0 +1,280 @@
+{
+  "main": {
+    "id": "175a401b59fddb92",
+    "type": "split",
+    "children": [
+      {
+        "id": "6c0499fe1f1dba93",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d40971b9566025a",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c8acfdb45479a348",
+    "type": "split",
+    "children": [
+      {
+        "id": "659c4510b3e2a314",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ba968d98ae36d058",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byCreatedTimeReverse",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ca7d3ddcfa8845a1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#test",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7e95f09f42f1dabf",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 217.50312423706055
+  },
+  "right": {
+    "id": "3d0fad1c95782496",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee43e1da7ddb7b7a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9efaefd4710cf3e5",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Journal/01 - Daily/2025 Weeks/44/Thursday, 30.10.2025.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Thursday, 30.10.2025"
+            }
+          },
+          {
+            "id": "b6b6a71a42eee0e7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "08일 ( 월 일).md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 08일 ( 월 일)"
+            }
+          },
+          {
+            "id": "48a4aaa1ea32e203",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "99e3d8573accb379",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Journal/01 - Daily/2025 Weeks/47/Tuesday, 18.11.2025.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Tuesday, 18.11.2025"
+            }
+          },
+          {
+            "id": "acf4d31fc8d3b0aa",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "2a2fb8bfa6f2884f",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ],
+        "currentTab": 5
+      },
+      {
+        "id": "64d776c57410d2e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a150d37ec484f0ac",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Journal/01 - Daily/2025 Weeks/49/Thursday, 04.12.2025.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 1,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph of Thursday, 04.12.2025"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 337.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "github-sync:Sync with Remote": false,
+      "templater-obsidian:Templater": false,
+      "daily-notes:Open today's daily note": true,
+      "periodic-notes:Open today": false
+    }
+  },
+  "active": "7d40971b9566025a",
+  "lastOpenFiles": [
+    "Journal/01 - Daily/2026 Weeks/9/Thursday, 02.26.2026.md",
+    "Journal/01 - Daily/2026 Weeks/9/Wednesday, 02.25.2026.md",
+    "Journal/01 - Daily/2026 Weeks/Q1",
+    "Journal/02 - Weekly/2025/W - 49.md",
+    "Daily Notes/Daily Template.md",
+    "Journal/01 - Daily/2026 Weeks/9/Tuesday, 02.24.2026.md",
+    "Templates/Daily Note Template.md",
+    "Templates/End of Day Report.md",
+    "Journal/01 - Daily/2026 Weeks/9/Monday, 02.23.2026.md",
+    "Journal/01 - Daily/2026 Weeks/9",
+    "Udemy.md",
+    "Random Sanity Query content.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/8/Thursday, 02.19.2026.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/8/Wednesday, 02.18.2026.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/8/Tuesday, 02.17.2026.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/8",
+    "Journal/01 - Daily/2026 Weeks/Q1/7/Monday, 02.09.2026.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/7",
+    "Journal/01 - Daily/2026 Weeks/Q1/6/Friday, 02.06.2026.md",
+    "Convos/SC - 12188 - errors > sanity.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/6/Thursday, 02.05.2026.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/6/Wednesday, 02.04.2026.md",
+    "engageHowItWorks26.json",
+    "superstartHowItWorks26.json",
+    "mixHowItWorks26.json",
+    "moveHowItWorks26.json",
+    "Journal/01 - Daily/2026 Weeks/Q1/6/Tuesday, 02.03.2026.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/6/Monday, 02.02.2026.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/5/Thursday, 01.29.2026.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/5/Wednesday, 01.28.2026.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/5/Tuesday, 01.27.2026.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/6",
+    "SpaceTrader.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/5/Monday, 01.26.2026.md",
+    "Journal/01 - Daily/2026 Weeks/Q1/5",
+    "Untitled.canvas",
+    "Daily Notes/images/carbon.png",
+    "Game trancker/API graph.canvas"
+  ]
+}
